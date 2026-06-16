@@ -6,7 +6,7 @@ export default async function handler(req, res) {
       await fetch('https://api.github.com/repos/thanhtientt51-commits/phone-data/issues', {
         method: 'POST',
         headers: {
-          'Authorization': 'token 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',
+          'Authorization': 'token ' + process.env.GH_TOKEN,
           'Content-Type': 'application/json',
           'Accept': 'application/vnd.github+json',
           'User-Agent': 'vercel-phone-collector'
